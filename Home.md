@@ -31,10 +31,21 @@ Instead, it will allow you to use the blueprint menu directly to generate sequen
 ![](./images/thermal-nimbus.webp)
 
 This is the fun part, where a GM can create triggers using any registered application, playing with boxes and lines.
-Simply add at least one event node (they are the entry point of an executed trigger) and follow with the other different nodes available to generate a trigger logic.
+Simply add at least one event node (they are the entry point of an executed trigger) and follow with the other different
+nodes available to generate a trigger logic.
+
+Third party can directly register triggers to be loaded in your worlds, this allow modules to act
+as triggers "library" that GMs can then decide to enable or not in their world. The best way is to create the triggers in a world,
+export them as json, add the the file to a module and register the file using the provided hook.
+
+```js
+Hooks.once("triggerEngine.registerTriggers", (registerTriggers) => {
+  registerTriggers("<module-id>", "<application-id>", triggersOrFilePath);
+});
+```
 
 > [!NOTE]
-> Third party can directly register triggers files to be loaded in your worlds, this allow modules to act as triggers "library" that GMs can then decide to enable or not in their world.
+> The `<module-id>` and `<application-id>` are the same that the ones used to register the application those triggers belong to.
 
 ## 3. Playing
 
@@ -42,3 +53,7 @@ While playing, the enabled triggers will be executed based on different actions/
 
 The module is made so only what is absolutely necessary is running in the background, reducing its footprint to a minimum.
 Any trigger that isn't enabled will be as though it wasn't in your world altogether.
+
+```
+
+```
