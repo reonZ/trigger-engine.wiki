@@ -42,7 +42,7 @@ export them as json, add the the file to a module and register the file using th
 
 ```js
 Hooks.once("triggerEngine.registerTriggers", (registerTriggers) => {
-  registerTriggers("<module-id>", "<application-id>", triggersOrFilePath);
+  registerTriggers("<module-id>", "<application-id>", triggersOrFilePath),
 });
 ```
 
@@ -55,7 +55,3 @@ While playing, the enabled triggers will be executed based on different actions/
 
 The module is made so only what is absolutely necessary is running in the background, reducing its footprint to a minimum.
 Any trigger that isn't enabled will be as though it wasn't in your world altogether.
-
-```
-
-```

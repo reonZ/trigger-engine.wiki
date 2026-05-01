@@ -14,7 +14,7 @@ To register a trigger application, you must use the following hook, which has th
 
 ```js
 Hooks.once("triggerEngine.registerApplication", (registerApplication) => {
-  registerApplication("<module-id>", "<application-id>", applicationData);
+  registerApplication("<module-id>", "<application-id>", applicationData),
 });
 ```
 
@@ -22,13 +22,13 @@ The `applicationData` object contains the different parts that define your appli
 
 ```js
 type ApplicationData =  {
-   convertors?: EntryConvertor[];
-   entries?: (typeof NodeEntry)[];
-   hooks?: (typeof TriggerHook)[];
-   nodes?: (typeof TriggerNode)[];
-   builtins?: (BuiltInOptions | true);
-   mode?: "setting" | "free";
-   setting?: ApplicationMenuOptions;
+   convertors?: EntryConvertor[],
+   entries?: (typeof NodeEntry)[],
+   hooks?: (typeof TriggerHook)[],
+   nodes?: (typeof TriggerNode)[],
+   builtins?: (BuiltInOptions | true),
+   mode?: "setting" | "free",
+   setting?: ApplicationMenuOptions,
 }
 ```
 
@@ -88,13 +88,12 @@ either as a whole (by setting `applicationData.builtins` to `true`) or by specif
 
 ```js
 type BuiltInOptions = {
-{
-    entries?: ("number" | "boolean" | "any" | "item" | "target" | "text" | "user")[];
-    convertors?: ("item-to-target" | "text-to-number" | "number-to-text" | "user-to-target" | "target-to-user")[];
+    entries?: ("number" | "boolean" | "any" | "item" | "target" | "text" | "user")[],
+    convertors?: ("item-to-target" | "text-to-number" | "number-to-text" | "user-to-target" | "target-to-user")[],
     hooks?: (
         "create-combatant-hook" | "create-token-hook" | "delete-combatant-hook" | "delete-token-hook" |
         "execute-hook" | "move-token-hook" | "region-hook" | "test-hook"
-    )[];
+    )[],
     nodes?: (
         "execute-event" | "await-confirm" | "console-log" | "create-message" | "delete-item" |
         "execute-script" | "update-item" | "if-truthy" | "is-combatant" | "list-contains" |
@@ -103,8 +102,8 @@ type BuiltInOptions = {
         "actors-match" | "break-loop" | "compare-numbers" | "filter-targets" | "format-text" |
         "resolve-formula" | "texts-match" | "split-boolean" | "split-number" | "split-text" |
         "current-combatant" | "scene-targets" | "user-value"
-    )[];
-}}
+    )[],
+}
 ```
 
 > [!TIP]
@@ -125,15 +124,15 @@ Just like in a lot of other places, the module allows you to localize your appli
 it will always look for a specific predefined path but you can also override it by providing either a string
 or a localization key.
 
-This section allow you to override the setting menu localization paths.
+This section allows you to override the setting menu localization paths.
 The default path for each property is as follow: `<module-id>.<application-id>.setting.<property>`
 
 ```js
 type ApplicationMenuOptions = {
-    hint?: string;
-    icon?: string;
-    label?: string;
-    name?: string;
+    hint?: string,
+    icon?: string,
+    label?: string,
+    name?: string,
 };
 ```
 
