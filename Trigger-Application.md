@@ -39,9 +39,9 @@ the user will be able to drag a connection between them without needing to do an
 
 ```js
 type EntryConvertor<TInput extends any = any, TOutput extends any = any> = {
-    output: string;
-    input: string;
-    convertToInput: (value: TOutput, userContext: UserPF2e) => Promise<TInput> | TInput;
+    output: string,
+    input: string,
+    convertToInput: (value: TOutput, userContext: UserPF2e) => Promise<TInput> | TInput,
 };
 ```
 
