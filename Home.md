@@ -30,7 +30,7 @@ Instead, it will allow you to use the blueprint menu directly to generate sequen
 
 ## 2. Building
 
-![](./images/thermal-nimbus.webp)
+You can see a step by step creation of the Thermal Nimbus trigger ![here](./images/thermal-nimbus.pdf).
 
 This is the fun part, where a GM can create triggers using any registered application, playing with boxes and lines.
 Simply add at least one event node (they are the entry point of an executed trigger) and follow with the other different
