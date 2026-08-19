@@ -32,7 +32,7 @@ Instead, it will allow you to use the blueprint menu directly to generate sequen
 
 ![](./images/thermal-nimbus.webp)
 
-You can find a step by steap creation of the Thermal nimbus trigger ![here](https://raw.githubusercontent.com/wiki/reonZ/trigger-engine/images/thermal-nimbus.pdf)
+You can find a step by steap creation of the Thermal nimbus trigger here: https://raw.githubusercontent.com/wiki/reonZ/trigger-engine/images/thermal-nimbus.pdf
 
 This is the fun part, where a GM can create triggers using any registered application, playing with boxes and lines.
 Simply add at least one event node (they are the entry point of an executed trigger) and follow with the other different
